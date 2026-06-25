@@ -1,0 +1,21 @@
+Ticket,Category
+"My internet is not working",Network
+"Unable to login to my account",Login
+"Forgot my password",Login
+"Printer is not printing",Hardware
+"Laptop is overheating",Hardware
+"Email is not syncing",Email
+"Cannot send emails",Email
+"WiFi disconnects frequently",Network
+"System is running very slow",Performance
+"Application crashes on startup",Software
+"Software installation failed",Software
+"Computer freezes while working",Performance
+"Need password reset",Login
+"VPN connection failed",Network
+"Keyboard keys are not working",Hardware
+"Outlook is not opening",Email
+"Blue screen error on laptop",Hardware
+"Unable to install antivirus",Software
+"PC takes too long to boot",Performance
+"Internet speed is very slow",Network
